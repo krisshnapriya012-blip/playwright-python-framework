@@ -10,7 +10,7 @@ BASE_URL = os.getenv("BASE_URL")
 
 # Browser configuration
 BROWSER = "chromium"
-HEADLESS = False
+HEADLESS = os.getenv("HEADLESS", "False").lower() == "true"
 
 # Default timeout in milliseconds
 DEFAULT_TIMEOUT = 10000
