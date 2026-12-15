@@ -1,0 +1,27 @@
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Pytest cache
+.pytest_cache/
+
+# Test results
+test-results/
+allure-results/
+
+# Generated reports and screenshots
+reports/*
+screenshots/*
+
+# Environment secrets
+.env
+
+# VS Code local settings
+.vscode/
+
+allure-results/
+allure-report/

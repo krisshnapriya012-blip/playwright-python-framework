@@ -1,0 +1,23 @@
+{
+    "valid_login_data": {
+        "username": "standard_user",
+        "password": "secret_sauce"
+    },
+    "invalid_login_data": [
+        {
+            "username": "wrong_user1",
+            "password": "secret_sauce",
+            "test_case": "invalid_username"
+        },
+        {
+            "username": "standard_user",
+            "password": "wrong_password",
+            "test_case": "invalid_password"
+        },
+        {
+            "username": "wrong_user2",
+            "password": "wrong_password",
+            "test_case": "invalid_username_and_password"
+        }
+    ]
+}
